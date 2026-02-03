@@ -81,16 +81,19 @@ DATABASES = {
         'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
     }
 }
-# DATABASES = {
+#Server=tcp:hengadmin.database.windows.net,1433;Initial Catalog=free-sql-db-6431485;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication="Active Directory Default";
+#DATABASES = {
 #     'default': {
 #         'ENGINE': 'mssql',
-#         'NAME': 'bearlab-db',
-#         'USER': 'bearlab-admin',
-#         'PASSWORD': '@dmin1234567',
-#         'HOST': 'bearlab-server.database.windows.net',
+#         'NAME': 'free-sql-db-6431485',
+#         'USER': 'hengadmin',
+#         'PASSWORD': 'Viewpoint04',
+#         'HOST': 'hengadmin.database.windows.net',
 #         'PORT': '1433',
 #         'OPTIONS': {
 #             'driver': 'ODBC Driver 18 for SQL Server',
+#             'extra_params': 'Encrypt=yes;TrustServerCertificate=no;Authentication="Active Directory Default";'
+#                
 #         },
 #     },
 # }
