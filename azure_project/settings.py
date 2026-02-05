@@ -75,28 +75,27 @@ WSGI_APPLICATION = 'azure_project.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/2.1/ref/settings/#databases
 
+# DATABASES = {
+#     'default': {
+#         'ENGINE': 'django.db.backends.sqlite3',
+#         'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+#     }
+# }
+#Server=tcp:hengadmin.database.windows.net,1433;Initial Catalog=free-sql-db-5064822;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication="Active Directory Default";
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
-    }
+        'ENGINE': 'mssql',
+        'NAME': 'free-sql-db-5064822',
+        'USER': 'heng',
+        'PASSWORD': 'Viewpoint04',
+        'HOST': 'hengadmin.database.windows.net',
+        'PORT': '1433',
+        'OPTIONS': {
+            'driver': 'ODBC Driver 18 for SQL Server',
+               
+        },
+    },
 }
-#Server=tcp:hengadmin.database.windows.net,1433;Initial Catalog=free-sql-db-6431485;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;Authentication="Active Directory Default";
-#DATABASES = {
-#     'default': {
-#         'ENGINE': 'mssql',
-#         'NAME': 'free-sql-db-6431485',
-#         'USER': 'hengadmin',
-#         'PASSWORD': 'Viewpoint04',
-#         'HOST': 'hengadmin.database.windows.net',
-#         'PORT': '1433',
-#         'OPTIONS': {
-#             'driver': 'ODBC Driver 18 for SQL Server',
-#             'extra_params': 'Encrypt=yes;TrustServerCertificate=no;Authentication="Active Directory Default";'
-#                
-#         },
-#     },
-# }
 
 
 # Password validation
